@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chá de Bebê da Princesa</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+background:linear-gradient(180deg,#ffe6f0,#fff);
+color:#444;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.hero{
+background:white;
+border-radius:20px;
+padding:40px 25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+h1{
+font-family:'Playfair Display',serif;
+color:#d46a92;
+font-size:42px;
+margin-bottom:10px;
+}
+
+.subtitle{
+font-size:18px;
+color:#777;
+margin-bottom:25px;
+}
+
+.info{
+font-size:16px;
+line-height:1.8;
+}
+
+.card{
+background:white;
+padding:30px;
+margin-top:25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+h2{
+font-family:'Playfair Display',serif;
+color:#b84c77;
+margin-bottom:20px;
+}
+
+.gifts{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:12px;
+}
+
+.gift{
+background:#fff0f6;
+border-radius:10px;
+padding:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:14px;
+}
+
+button{
+background:#d46a92;
+border:none;
+color:white;
+padding:10px 16px;
+border-radius:8px;
+cursor:pointer;
+font-size:14px;
+}
+
+button:hover{
+background:#bf5b80;
+}
+
+.confirm{
+margin-top:20px;
+text-align:center;
+}
+
+.invite-card{
+background:linear-gradient(135deg,#ffd9e8,#fff);
+padding:35px;
+border-radius:20px;
+text-align:center;
+border:2px dashed #f2a6c4;
+}
+
+.invite-title{
+font-family:'Playfair Display',serif;
+font-size:32px;
+color:#d46a92;
+}
+
+.whats{
+margin-top:20px;
+}
+
+.footer{
+margin-top:30px;
+text-align:center;
+font-size:14px;
+color:#777;
+}
+
+.checkbox{
+transform:scale(1.3);
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="hero">
+<h1>👑 Chá de Bebê 👑</h1>
+<div class="subtitle">Estamos esperando uma princesinha!</div>
+
+<div class="info">
+<strong>Bebê:</strong> Nome da Bebê<br>
+<strong>Data:</strong> Dia / Mês / Ano<br>
+<strong>Horário:</strong> Horário<br>
+<strong>Local:</strong> Endereço do evento
+</div>
+
+<p style="margin-top:20px">Sua presença deixará esse momento ainda mais especial 💗</p>
+</div>
+
+<div class="card">
+<h2>🎁 Lista de Presentes</h2>
+
+<p>Marque o presente que você deseja levar:</p>
+
+<div class="gifts">
+<div class="gift">Fralda RN <input type="checkbox" class="checkbox"></div>
+<div class="gift">Fralda P <input type="checkbox" class="checkbox"></div>
+<div class="gift">Fralda M <input type="checkbox" class="checkbox"></div>
+<div class="gift">Lenço Umedecido <input type="checkbox" class="checkbox"></div>
+<div class="gift">Pomada para Assadura <input type="checkbox" class="checkbox"></div>
+<div class="gift">Sabonete Infantil <input type="checkbox" class="checkbox"></div>
+<div class="gift">Shampoo de Bebê <input type="checkbox" class="checkbox"></div>
+<div class="gift">Toalha de Banho <input type="checkbox" class="checkbox"></div>
+<div class="gift">Body Infantil <input type="checkbox" class="checkbox"></div>
+<div class="gift">Manta de Bebê <input type="checkbox" class="checkbox"></div>
+<div class="gift">Babador <input type="checkbox" class="checkbox"></div>
+<div class="gift">Meias de Bebê <input type="checkbox" class="checkbox"></div>
+</div>
+
+<div class="confirm">
+<button onclick="confirmGift()">Confirmar Presente</button>
+</div>
+</div>
+
+<div class="card">
+<h2>💌 Convite para WhatsApp</h2>
+
+<div class="invite-card" id="invite">
+<div class="invite-title">Chá de Bebê da Nossa Princesa</div>
+
+<p>
+Com muita alegria convidamos você para celebrar a chegada da nossa bebê! 👶💖
+</p>
+
+<p>
+📅 Data: Dia / Mês / Ano<br>
+⏰ Horário: Horário<br>
+📍 Local: Endereço
+</p>
+
+<p>Esperamos você! 💕</p>
+</div>
+
+<div class="whats">
+<button onclick="shareWhats()">Enviar Convite pelo WhatsApp</button>
+</div>
+
+</div>
+
+<div class="footer">
+Feito com carinho para celebrar a chegada da nossa princesinha 👶👑
+</div>
+
+</div>
+
+<script>
+function confirmGift(){
+alert("Obrigado por confirmar seu presente! 💝")
+}
+
+function shareWhats(){
+let text = "Você está convidado para o Chá de Bebê da nossa princesa! 👶💗\n\nData: Dia/Mês/Ano\nHorário: Horário\nLocal: Endereço";
+let url = "https://wa.me/?text=" + encodeURIComponent(text);
+window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
